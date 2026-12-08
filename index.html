@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MKA Performance | Mentoria Específica de Voleibol - Micael Leite</title>
+  <meta name="description" content="Mentoria individual e em pequenos grupos de voleibol em Porto Velho - RO com o treinador Micael Leite. Treinamento específico por posição para alto rendimento." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0A0A0C',
+              dark: '#121318',
+              card: '#181A20',
+              gold: '#D4AF37',
+              goldLight: '#F3D066',
+              goldDark: '#AA8822',
+              green: '#0F2E22'
+            }
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0A0A0C;
+      color: #F3F4F6;
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #F3D066 0%, #D4AF37 50%, #AA8822 100%);
+    }
+    .gold-text {
+      background: linear-gradient(135deg, #F3D066 0%, #D4AF37 60%, #C59B27 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-gold selection:text-brand-black">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full z-50 bg-brand-black/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg gold-gradient flex items-center justify-center text-brand-black font-display font-extrabold text-xl tracking-wider shadow-lg">
+          MKA
+        </div>
+        <div>
+          <span class="font-display font-bold text-2xl tracking-wider text-white block leading-none">MKA PERFORMANCE</span>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-brand-gold font-semibold">Voleibol de Alto Rendimento</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="#metodologia" class="hover:text-brand-gold transition">Metodologia</a>
+        <a href="#posicoes" class="hover:text-brand-gold transition">Posições</a>
+        <a href="#cronograma" class="hover:text-brand-gold transition">Cronograma</a>
+        <a href="#trajetoria" class="hover:text-brand-gold transition">Trajetória &amp; Conquistas</a>
+        <a href="#inscricao" class="px-5 py-2.5 rounded-lg gold-gradient text-brand-black font-bold hover:opacity-90 transition shadow-md">
+          Agendar Mentoria
+        </a>
+      </nav>
+
+      <a href="https://wa.me/5569992582096?text=Ol%C3%A1%20Micael!%20Gostaria%20de%20saber%20mais%20sobre%20a%20mentoria%20MKA%20Performance." target="_blank" rel="noopener noreferrer" class="md:hidden px-4 py-2 rounded-lg gold-gradient text-brand-black font-bold text-sm">
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-brand-gold/15 via-brand-black to-brand-black -z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-gold/10 border border-brand-gold/30 text-brand-gold text-xs font-semibold uppercase tracking-wider">
+            <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+            Porto Velho - RO • Vagas Limitadas por Turma
+          </div>
+
+          <h1 class="font-display font-extrabold text-5xl sm:text-6xl lg:text-7xl uppercase leading-[0.95] tracking-tight text-white">
+            Saia da zona de conforto. <span class="gold-text">Domine a sua posição.</span>
+          </h1>
+
+          <p class="text-lg text-gray-300 max-w-2xl leading-relaxed">
+            Mentoria individual e em pequenos grupos conduzida pelo treinador <strong class="text-white">Micael Leite</strong>. Treinamento técnico, tático e análise de desempenho desenhados especificamente para o que a sua função exige em quadra.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#inscricao" class="px-8 py-4 rounded-xl gold-gradient text-brand-black font-bold text-center text-base hover:opacity-95 transition shadow-xl shadow-brand-gold/10">
+              Garantir Minha Vaga
+            </a>
+            <a href="https://wa.me/5569992582096?text=Ol%C3%A1%20Micael!%20Tenho%20interesse%20na%20mentoria%20espec%C3%ADfica%20de%20voleibol." target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-xl bg-white/5 border border-white/15 text-white font-semibold text-center text-base hover:bg-white/10 transition flex items-center justify-center gap-2">
+              Falar Direto no WhatsApp
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/10">
+            <div>
+              <span class="font-display font-extrabold text-3xl sm:text-4xl text-brand-gold block">+40</span>
+              <span class="text-xs sm:text-sm text-gray-400">Títulos Conquistados</span>
+            </div>
+            <div>
+              <span class="font-display font-extrabold text-3xl sm:text-4xl text-brand-gold block">Desde 2022</span>
+              <span class="text-xs sm:text-sm text-gray-400">Formando Atletas</span>
+            </div>
+            <div>
+              <span class="font-display font-extrabold text-3xl sm:text-4xl text-brand-gold block">100%</span>
+              <span class="text-xs sm:text-sm text-gray-400">Foco por Posição</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden border border-brand-gold/30 bg-brand-card shadow-2xl">
+            <img src="img/coach-fav-sub16.jpg" alt="Treinador Micael Leite com troféus de Campeão e Melhor Técnico" class="w-full h-[460px] object-cover object-top" />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/30 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <span class="px-3 py-1 rounded bg-brand-gold text-brand-black font-bold text-xs uppercase tracking-wider">Head Coach</span>
+              <h2 class="font-display font-bold text-3xl text-white mt-2">Micael Leite</h2>
+              <p class="text-sm text-gray-300 mt-1">Treinador de Voleibol • Presidente AAPV • Especialista em Desenvolvimento de Base e Alto Rendimento</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metodologia -->
+  <section id="metodologia" class="py-20 bg-brand-dark border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-brand-gold font-bold text-xs uppercase tracking-[0.2em]">Filosofia de Treino</span>
+        <h2 class="font-display font-extrabold text-4xl sm:text-5xl uppercase text-white mt-2">
+          Disciplina vence talento quando o talento não treina com propósito
+        </h2>
+        <p class="text-gray-400 mt-4 text-base leading-relaxed">
+          Em treinos coletivos tradicionais, há pouco tempo para corrigir detalhes finos de mecânica de salto, entrada de ataque, leitura de bloqueio ou ajuste de passe. Na MKA Performance, cada repetição tem correção imediata.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+        <div class="p-7 rounded-2xl bg-brand-card border border-white/10 hover:border-brand-gold/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold font-display font-bold text-2xl mb-5">01</div>
+          <h3 class="font-display font-bold text-2xl uppercase text-white">Correção Biomecânica</h3>
+          <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+            Ajuste detalhado de passadas, tempo de bola, alavanca de ataque, plataforma de recepção e deslocamento defensivo para maximizar potência e prevenir lesões.
+          </p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-brand-card border border-white/10 hover:border-brand-gold/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold font-display font-bold text-2xl mb-5">02</div>
+          <h3 class="font-display font-bold text-2xl uppercase text-white">Análise de Desempenho</h3>
+          <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+            Metodologia aplicada com fundamentos de estatística e leitura tática de jogo para que o atleta tome decisões mais rápidas e inteligentes sob pressão.
+          </p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-brand-card border border-white/10 hover:border-brand-gold/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold font-display font-bold text-2xl mb-5">03</div>
+          <h3 class="font-display font-bold text-2xl uppercase text-white">Grupos Reduzidos</h3>
+          <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+            Atendimento individual ou em grupos reduzidos por função, garantindo alto volume de contatos úteis com a bola e acompanhamento próximo em cada sessão.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Posições -->
+  <section id="posicoes" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="text-brand-gold font-bold text-xs uppercase tracking-[0.2em]">Especialização Técnica</span>
+        <h2 class="font-display font-extrabold text-4xl sm:text-5xl uppercase text-white mt-2">
+          Treinamento Específico por Posição
+        </h2>
+        <p class="text-gray-400 mt-3 text-base">
+          Escolha a sua função em quadra e evolua nos fundamentos decisivos para conquistar titularidade e convocações.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        <div class="p-6 rounded-2xl bg-brand-card border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Função 01</span>
+          <h3 class="font-display font-bold text-2xl uppercase text-white mt-1">Ponteiros</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-300">
+            <li>• Linha de passe e estabilidade de recepção</li>
+            <li>• Ataque nas pontas e pipe (fundo de quadra)</li>
+            <li>• Exploração de bloqueio e variação de golpes</li>
+          </ul>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-card border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Função 02</span>
+          <h3 class="font-display font-bold text-2xl uppercase text-white mt-1">Opostos</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-300">
+            <li>• Definição de bolas altas e contra-ataques</li>
+            <li>• Saída de rede e ataque da posição 1</li>
+            <li>• Bloqueio na extremidade contra ponteiros</li>
+          </ul>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-card border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Função 03</span>
+          <h3 class="font-display font-bold text-2xl uppercase text-white mt-1">Centrais</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-300">
+            <li>• Tempo de ataque (bola rápida e china)</li>
+            <li>• Leitura, deslocamento e fechamento de bloqueio</li>
+            <li>• Transição rápida defesa-ataque</li>
+          </ul>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-card border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Função 04</span>
+          <h3 class="font-display font-bold text-2xl uppercase text-white mt-1">Levantadores</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-300">
+            <li>• Precisão de toque, suspensão e distribuição</li>
+            <li>• Leitura do bloqueio adversário</li>
+            <li>• Defesa na posição 1 e bola de segunda</li>
+          </ul>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-card border border-white/10 sm:col-span-2 lg:col-span-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Função 05</span>
+          <h3 class="font-display font-bold text-2xl uppercase text-white mt-1">Líberos &amp; Especialistas em Fundo</h3>
+          <div class="grid sm:grid-cols-2 gap-4 mt-4 text-sm text-gray-300">
+            <ul class="space-y-2">
+              <li>• Passe A/B contra saques viagem e flutuante</li>
+              <li>• Posicionamento defensivo e leitura de diagonal/paralela</li>
+            </ul>
+            <ul class="space-y-2">
+              <li>• Levantamento de manchete e toque fora da zona</li>
+              <li>• Cobertura de ataque e comunicação em quadra</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cronograma -->
+  <section id="cronograma" class="py-20 bg-brand-dark border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <span class="text-brand-gold font-bold text-xs uppercase tracking-[0.2em]">Organização das Turmas</span>
+          <h2 class="font-display font-extrabold text-4xl sm:text-5xl uppercase text-white mt-2">
+            Blocos de Treinamento
+          </h2>
+        </div>
+        <p class="text-gray-400 text-sm max-w-md">
+          Sessões organizadas por naipe e especificidade técnica em Porto Velho - RO. Consulte disponibilidade de horário individual ou em grupo.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 mt-12">
+        <div class="p-8 rounded-2xl bg-brand-card border border-brand-gold/30">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Turno Matutino</span>
+            <span class="font-display font-bold text-2xl text-white">08:00 às 13:00</span>
+          </div>
+          <h3 class="font-display font-bold text-3xl uppercase text-white mt-4">Turmas Masculinas</h3>
+          <p class="text-gray-400 text-sm mt-2 leading-relaxed">
+            Blocos divididos por posição (Ponteiros, Opostos, Centrais, Levantadores e Líberos) com intensidade competitiva e foco em evolução técnica.
+          </p>
+          <a href="https://wa.me/5569992582096?text=Ol%C3%A1%20Micael!%20Quero%20consultar%20hor%C3%A1rios%20para%20a%20mentoria%20Masculina%20(manh%C3%A3)." target="_blank" rel="noopener noreferrer" class="inline-block mt-6 text-sm font-bold text-brand-gold hover:underline">
+            Consultar horários da manhã →
+          </a>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-brand-card border border-brand-gold/30">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Turno Vespertino</span>
+            <span class="font-display font-bold text-2xl text-white">A partir das 14:00</span>
+          </div>
+          <h3 class="font-display font-bold text-3xl uppercase text-white mt-4">Turmas Femininas</h3>
+          <p class="text-gray-400 text-sm mt-2 leading-relaxed">
+            Sessões dedicadas ao desenvolvimento técnico e tático feminino por função, preparando atletas para competições escolares, estaduais e seleções.
+          </p>
+          <a href="https://wa.me/5569992582096?text=Ol%C3%A1%20Micael!%20Quero%20consultar%20hor%C3%A1rios%20para%20a%20mentoria%20Feminina%20(tarde)." target="_blank" rel="noopener noreferrer" class="inline-block mt-6 text-sm font-bold text-brand-gold hover:underline">
+            Consultar horários da tarde →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trajetória & Conquistas -->
+  <section id="trajetoria" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-brand-gold font-bold text-xs uppercase tracking-[0.2em]">Credenciais &amp; Resultados</span>
+        <h2 class="font-display font-extrabold text-4xl sm:text-5xl uppercase text-white mt-2">
+          Trajetória &amp; Conquistas
+        </h2>
+        <p class="text-gray-400 mt-4 text-base leading-relaxed">
+          Atuando desde 2022 na formação e preparação de equipes competitivas em Rondônia — com passagens marcantes pela <strong class="text-white">Gazin Porto Velho</strong>, comando técnico da <strong class="text-white">Escola Prof. João Bento da Costa</strong> e presidência/direção técnica da <strong class="text-white">AAPV (Associação de Atletas e Pais de Voleibol de Porto Velho)</strong>.
+        </p>
+      </div>
+
+      <!-- Credenciais + Galeria do Treinador -->
+      <div class="grid lg:grid-cols-12 gap-8 mt-12 items-start">
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 rounded-2xl bg-brand-card border border-white/10">
+            <h3 class="font-display font-bold text-2xl uppercase text-brand-gold">Formação &amp; Capacitação</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-300">
+              <li>• <strong class="text-white">Bacharelado em Educação Física</strong> (8º período)</li>
+              <li>• <strong class="text-white">Curso de Treinador Nível 1 e Nível 2</strong> — Escola Internacional do Esporte (Prof. Josenildo Carvalho e Dr. Leandro Dutra)</li>
+              <li>• <strong class="text-white">Análise de Desempenho no Voleibol</strong> — DoubleH (Prof. Dennis Faust)</li>
+            </ul>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-brand-card border border-white/10">
+            <h3 class="font-display font-bold text-2xl uppercase text-brand-gold">Principais Títulos (+40 Conquistas)</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-gray-300">
+              <li>🏆 <strong class="text-white">Campeão JOER 2026</strong> — Fases Estadual e Macro-Regional</li>
+              <li>🏆 <strong class="text-white">Campeão Jogos Jurídicos 2026</strong></li>
+              <li>🏆 <strong class="text-white">Tricampeão Intermed</strong> (2024, 2025 e 2026)</li>
+              <li>🏆 <strong class="text-white">Campeão &amp; Melhor Técnico</strong> — Copa FAV Sub-16 e Copa Jipa Sub-17</li>
+              <li>🏆 <strong class="text-white">Campeão Copa VS, Copa Cooped, Série Ouro SESI e Portal Norte</strong></li>
+              <li>🥈 <strong class="text-white">Vice-Campeão Liga Rondoniense 3ª Divisão 2026</strong> (Masc. e Fem.)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Fotos do Treinador -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+          <div class="relative rounded-2xl overflow-hidden border border-white/10 group h-72">
+            <img src="img/coach-juridicos-2026.jpg" alt="Micael Leite Campeão Jogos Jurídicos 2026" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-xs font-bold uppercase text-brand-gold">Título Estadual</span>
+              <p class="text-white font-display font-bold text-xl">Campeão Jogos Jurídicos 2026</p>
+            </div>
+          </div>
+
+          <div class="relative rounded-2xl overflow-hidden border border-white/10 group h-72">
+            <img src="img/coach-quadra.jpg" alt="Micael Leite vibrando na beira da quadra" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-xs font-bold uppercase text-brand-gold">Intensidade em Quadra</span>
+              <p class="text-white font-display font-bold text-xl">Liderança &amp; Entrega Total</p>
+            </div>
+          </div>
+
+          <div class="relative rounded-2xl overflow-hidden border border-white/10 group h-72">
+            <img src="img/coach-copa-vs.jpg" alt="Micael Leite com atleta campeã na Copa VS" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-xs font-bold uppercase text-brand-gold">Formação de Talentos</span>
+              <p class="text-white font-display font-bold text-xl">Campeão Festival Infantil / Copa VS</p>
+            </div>
+          </div>
+
+          <div class="relative rounded-2xl overflow-hidden border border-white/10 group h-72">
+            <img src="img/coach-fav-sub16.jpg" alt="Micael Leite Melhor Técnico II Torneio FAV Sub-16" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-xs font-bold uppercase text-brand-gold">Reconhecimento Individual</span>
+              <p class="text-white font-display font-bold text-xl">Campeão &amp; Melhor Técnico FAV</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mural de Atletas -->
+      <div class="mt-20 pt-16 border-t border-white/10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-brand-gold font-bold text-xs uppercase tracking-[0.2em]">Resultados Reais em Quadra</span>
+            <h3 class="font-display font-extrabold text-3xl sm:text-4xl uppercase text-white mt-1">
+              Mural de Atletas — Seleção Rondoniense
+            </h3>
+          </div>
+          <p class="text-gray-400 text-sm max-w-md">
+            Atletas treinados e mentorados que alcançaram convocações estaduais pela Seleção de Rondônia.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+          <!-- Alice Paiva -->
+          <div class="rounded-2xl overflow-hidden bg-brand-card border border-white/10 hover:border-brand-gold/40 transition group">
+            <div class="h-80 overflow-hidden bg-black">
+              <img src="img/alice-paiva.jpg" alt="Alice Paiva - Ponteira Seleção Sub-16 2026" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            </div>
+            <div class="p-5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Ponteira</span>
+                <span class="text-xs text-gray-400 font-medium">Sel. Sub-16 • 2026</span>
+              </div>
+              <h4 class="font-display font-bold text-2xl text-white mt-2">Alice Paiva</h4>
+            </div>
+          </div>
+
+          <!-- Julia Saavedra -->
+          <div class="rounded-2xl overflow-hidden bg-brand-card border border-white/10 hover:border-brand-gold/40 transition group">
+            <div class="h-80 overflow-hidden bg-black">
+              <img src="img/julia-saavedra.jpg" alt="Julia Saavedra - Oposta Seleção Sub-16 2026" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            </div>
+            <div class="p-5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Oposta</span>
+                <span class="text-xs text-gray-400 font-medium">Sel. Sub-16 • 2026</span>
+              </div>
+              <h4 class="font-display font-bold text-2xl text-white mt-2">Julia Saavedra</h4>
+            </div>
+          </div>
+
+          <!-- Felipe Samuel -->
+          <div class="rounded-2xl overflow-hidden bg-brand-card border border-white/10 hover:border-brand-gold/40 transition group">
+            <div class="h-80 overflow-hidden bg-black">
+              <img src="img/felipe-samuel.jpg" alt="Felipe Samuel - Ponteiro Seleção Sub-18 2025/2026" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" />
+            </div>
+            <div class="p-5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Ponteiro</span>
+                <span class="text-xs text-gray-400 font-medium">Sel. Sub-18 • 2025/2026</span>
+              </div>
+              <h4 class="font-display font-bold text-2xl text-white mt-2">Felipe Samuel</h4>
+            </div>
+          </div>
+
+          <!-- Melissa Pereira -->
+          <div class="rounded-2xl overflow-hidden bg-brand-card border border-white/10 hover:border-brand-gold/40 transition group">
+            <div class="h-80 overflow-hidden bg-black">
+              <img src="img/melissa-pereira.jpg" alt="Melissa Pereira - Ponteira Seleção Sub-16 2025" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            </div>
+            <div class="p-5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Ponteira</span>
+                <span class="text-xs text-gray-400 font-medium">Sel. Sub-16 • 2025</span>
+              </div>
+              <h4 class="font-display font-bold text-2xl text-white mt-2">Melissa Pereira</h4>
+            </div>
+          </div>
+
+          <!-- Luiz Henrique -->
+          <div class="rounded-2xl overflow-hidden bg-brand-card border border-white/10 hover:border-brand-gold/40 transition group">
+            <div class="h-80 overflow-hidden bg-black">
+              <img src="img/luiz-henrique.jpg" alt="Luiz Henrique - Oposto Seleção Sub-16 2024/2025" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            </div>
+            <div class="p-5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Oposto</span>
+                <span class="text-xs text-gray-400 font-medium">Sel. Sub-16 • 2024/2025</span>
+              </div>
+              <h4 class="font-display font-bold text-2xl text-white mt-2">Luiz Henrique</h4>
+            </div>
+          </div>
+
+          <!-- Diego Alves -->
+          <div class="rounded-2xl overflow-hidden bg-brand-card border border-white/10 hover:border-brand-gold/40 transition group">
+            <div class="h-80 overflow-hidden bg-black">
+              <img src="img/diego-alves.jpg" alt="Diego Alves - Central Seleção Sub-18 2025" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            </div>
+            <div class="p-5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-brand-gold/15 text-brand-gold text-xs font-bold uppercase">Central</span>
+                <span class="text-xs text-gray-400 font-medium">Sel. Sub-18 • 2025</span>
+              </div>
+              <h4 class="font-display font-bold text-2xl text-white mt-2">Diego Alves</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulário de Inscrição / WhatsApp -->
+  <section id="inscricao" class="py-20 bg-brand-dark border-t border-white/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="p-8 sm:p-12 rounded-3xl bg-brand-card border border-brand-gold/30 shadow-2xl">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="text-brand-gold font-bold text-xs uppercase tracking-[0.2em]">Dê o Próximo Passo</span>
+          <h2 class="font-display font-extrabold text-4xl sm:text-5xl uppercase text-white mt-2">
+            Agende Sua Avaliação ou Mentoria
+          </h2>
+          <p class="text-gray-400 text-sm sm:text-base mt-3">
+            Preencha seus dados abaixo para enviar uma mensagem pronta diretamente para o WhatsApp do treinador Micael Leite <strong class="text-white">(69) 99258-2096</strong>.
+          </p>
+        </div>
+
+        <form id="whatsappForm" class="mt-8 space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="nome" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Nome do Atleta</label>
+              <input type="text" id="nome" required placeholder="Seu nome completo" class="w-full px-4 py-3.5 rounded-xl bg-brand-black border border-white/15 text-white placeholder-gray-500 focus:outline-none focus:border-brand-gold" />
+            </div>
+
+            <div>
+              <label for="posicao" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Posição Principal</label>
+              <select id="posicao" required class="w-full px-4 py-3.5 rounded-xl bg-brand-black border border-white/15 text-white focus:outline-none focus:border-brand-gold">
+                <option value="Ponteiro(a)">Ponteiro(a)</option>
+                <option value="Oposto(a)">Oposto(a)</option>
+                <option value="Central">Central</option>
+                <option value="Levantador(a)">Levantador(a)</option>
+                <option value="Líbero">Líbero</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="naipe" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Naipe / Turno</label>
+              <select id="naipe" required class="w-full px-4 py-3.5 rounded-xl bg-brand-black border border-white/15 text-white focus:outline-none focus:border-brand-gold">
+                <option value="Masculino (Manhã - 08h às 13h)">Masculino (Manhã - 08h às 13h)</option>
+                <option value="Feminino (Tarde - a partir das 14h)">Feminino (Tarde - a partir das 14h)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="formato" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Formato de Mentoria</label>
+              <select id="formato" required class="w-full px-4 py-3.5 rounded-xl bg-brand-black border border-white/15 text-white focus:outline-none focus:border-brand-gold">
+                <option value="Individual">Mentoria Individual</option>
+                <option value="Pequeno Grupo por Posição">Pequeno Grupo por Posição</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="objetivo" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Principal Objetivo em Quadra</label>
+            <input type="text" id="objetivo" placeholder="Ex: Melhorar passe, impulsão de ataque, leitura de bloqueio..." class="w-full px-4 py-3.5 rounded-xl bg-brand-black border border-white/15 text-white placeholder-gray-500 focus:outline-none focus:border-brand-gold" />
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl gold-gradient text-brand-black font-extrabold text-base uppercase tracking-wider hover:opacity-95 transition shadow-xl">
+            Enviar Solicitação no WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 bg-brand-black border-t border-white/10 text-center text-sm text-gray-500">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-display font-bold text-lg text-white tracking-wider">MKA PERFORMANCE</p>
+      <p class="mt-1">Treinamento Específico de Voleibol • Porto Velho - Rondônia</p>
+      <p class="mt-2">
+        Contato direto: <a href="https://wa.me/5569992582096" target="_blank" rel="noopener noreferrer" class="text-brand-gold hover:underline">(69) 99258-2096</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const posicao = document.getElementById('posicao').value;
+      const naipe = document.getElementById('naipe').value;
+      const formato = document.getElementById('formato').value;
+      const objetivo = document.getElementById('objetivo').value.trim();
+
+      let msg = `Olá Micael! Tenho interesse na mentoria *MKA Performance*.
+
+`;
+      msg += `*Atleta:* ${nome}
+`;
+      msg += `*Posição:* ${posicao}
+`;
+      msg += `*Turma:* ${naipe}
+`;
+      msg += `*Formato:* ${formato}
+`;
+      if (objetivo) {
+        msg += `*Objetivo:* ${objetivo}
+`;
+      }
+      msg += `
+Gostaria de verificar horários disponíveis!`;
+
+      const url = `https://wa.me/5569992582096?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
